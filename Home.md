@@ -1,3 +1,4 @@
 Welcome to the pomodoro wiki!
 
-## Save버튼 Setting 페이지에서 눌렀을 때
+# Use cases와 약간 헷갈리는 과정들
+## When a user saves a new pomoSetting in the Setting page and then navigates to the main page to start a new cycle of pomo and break sessions.
