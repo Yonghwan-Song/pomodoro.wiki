@@ -1,5 +1,6 @@
 # With Two Different Browsers
 
+## 1.
 Scenario: 
 Start a pomodoro session in a vivaldi -> close the browser -> open firefox and continue the session -> session is finished
 
