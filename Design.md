@@ -7,10 +7,10 @@
 Origin === "https://pomodoro-apis.onrender.com"
 
 Origin + 
-         "/users/",
-         "/pomos/",
+         "/users",
+         "/pomos",
          "/recordOfToday",
 ```
 
 ### 목적
-HTTP Request를 최대한 덜 보내서 서버쪽 리소스를 아끼고, client입장에서는 더 빠른 시간 내에 원하는 데이터를 가져오기 위해 (Cache Storage는 user의 브라우저 내에 있기 때문에 사실상 데이터 packet의 여정이 존재하지 않는다)
+HTTP Request를 최대한 덜 보내서 서버쪽 리소스를 아끼고, client입장에서는 원하는 데이터를 더 빨리 가져오기 위해 (Cache Storage는 user의 브라우저 내에 있기 때문에 사실상 데이터 packet의 여정이 존재하지 않는다)
