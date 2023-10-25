@@ -7,9 +7,9 @@
 Origin === "https://pomodoro-apis.onrender.com"
 
 Origin + 
-         "/users/:userEmail",
-         "/pomos/:userEmail",
-         "https://pomodoro-apis.onrender.com/recordOfToday",
+         "/users/",
+         "/pomos/",
+         "/recordOfToday",
 ```
 
 ### 목적
