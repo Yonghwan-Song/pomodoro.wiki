@@ -1,5 +1,10 @@
 # Cache Storage와 IndexedDB를 앱에서 어떻게 활용하고 있는지에 대해
 
+## Example 
+
+![image](https://github.com/Yonghwan-Song/pomodoro/assets/72689705/fad69a5a-30ac-4194-9d4a-ba51c9ead54d)
+
+
 ## Cache Storage
 기본적으로, app에서 발생하는 모든 HTTP Get Request에 대한 successful response는 cache storage에 저장하고 있습니다.
 **List of Urls for GET HTTP Requests**
