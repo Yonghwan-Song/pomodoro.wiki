@@ -2,7 +2,7 @@
 
 ## Example 
 
-![image](https://github.com/Yonghwan-Song/pomodoro/assets/72689705/fad69a5a-30ac-4194-9d4a-ba51c9ead54d)
+[![image](https://github.com/Yonghwan-Song/pomodoro/assets/72689705/fad69a5a-30ac-4194-9d4a-ba51c9ead54d)](https://github.com/Yonghwan-Song/pomodoro/assets/72689705/fad69a5a-30ac-4194-9d4a-ba51c9ead54d)
 
 
 ## Cache Storage
