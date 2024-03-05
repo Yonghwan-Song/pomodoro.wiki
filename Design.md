@@ -4,6 +4,10 @@
 
 [![image](https://github.com/Yonghwan-Song/pomodoro/assets/72689705/fad69a5a-30ac-4194-9d4a-ba51c9ead54d)](https://github.com/Yonghwan-Song/pomodoro/assets/72689705/fad69a5a-30ac-4194-9d4a-ba51c9ead54d)
 
+**This picture below is almost the same as above except that it adds `index.tsx` and excludes the `cache` and `server`.**
+
+![어려웠던 점 첫번째(page-navigation)](https://github.com/Yonghwan-Song/pomodoro/assets/72689705/beca3bb9-8ecb-47ca-92a2-dc0044ef32e3)
+
 
 ## Cache Storage
 기본적으로, app에서 발생하는 모든 HTTP Get Request에 대한 successful response는 cache storage에 저장하고 있습니다.
