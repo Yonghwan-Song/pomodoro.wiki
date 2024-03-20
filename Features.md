@@ -7,3 +7,5 @@ This is an app I liked to use. I noticed that the app is reloaded when a user lo
 
 my app
 
+[myApp.logout-at-three-urls.webm](https://github.com/Yonghwan-Song/pomodoro/assets/72689705/b6f5b4b9-698c-4ed6-8bd4-58af13ae9712)
+
