@@ -1,5 +1,5 @@
 Welcome!!
 
 * [[Design | Design]]
-* [[Feature | Feature]]
+* [[Features | Features]]
 * [[Use Cases | Use Cases]]
