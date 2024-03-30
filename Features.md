@@ -5,7 +5,10 @@ This is an app I liked to use. I noticed that the app is reloaded when a user lo
 
 [pomofocus.io.logout.webm](https://github.com/Yonghwan-Song/pomodoro/assets/72689705/8e2d60ff-7b92-4645-a6b4-9a87d67fa812)
 
-My app
+<br/>
+  
+My app  
 
-[myApp.logout-at-three-urls.webm](https://github.com/Yonghwan-Song/pomodoro/assets/72689705/b6f5b4b9-698c-4ed6-8bd4-58af13ae9712)
+[logout-by-unmounting-at-3-urls.webm](https://github.com/Yonghwan-Song/pomodoro/assets/72689705/5828d8a2-c7ca-4978-8031-6b99451baf49)
+
 
