@@ -13,16 +13,21 @@ This picture below is almost the same as above except that it adds `index.tsx` a
 기본적으로, app에서 발생하는 모든 HTTP Get Request에 대한 successful response는 cache storage에 저장하고 있습니다.
 **List of Urls for GET HTTP Requests**
 ```
-Origin === "https://pomodoro-apis.onrender.com"
+Origin === "https://pomodoro-nest-apis.onrender.com"
 
 Origin + 
+         "/pomodoros",
          "/users",
-         "/pomos",
-         "/recordOfToday",
+         "/today-records",
 ```
 
 ### 사용 목적
-HTTP Request를 최대한 덜 보내서 서버쪽 리소스를 아끼고, client입장에서는 원하는 데이터를 더 빨리 가져오기 위해 (Cache Storage는 user의 브라우저 내에 있기 때문에 사실상 데이터 packet의 여정이 존재하지 않는다)
+1. ＂statistics＂ URL에 방문할 때마다 서버에서 데이터를 가져오는 것은 비효율적이므로 이를 방지 하기 위해서:
+
+Statistics Component가 render 될 때 side-effect로 `Origin + ＂/poomodoros＂`로 GET Request를 보낸다.
+
+2. 나머지 API URL들에서 가져오는 데이터들은 Context Provider에 의해 제공되고, 앱을 닫을 때 cache를 삭제하므로, 사실상 
+이 URL들에 해당하는 resource들은 caching 할 필요가 없는데 처음에 헷갈려서 그냥 다 하게 되었다.
 
 ### 선택한 이유
 
