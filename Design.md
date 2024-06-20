@@ -29,8 +29,6 @@ Statistics Component가 render 될 때 side-effect로 `Origin + ＂/poomodoros�
 2. 나머지 API URL들에서 가져오는 데이터들은 Context Provider에 의해 제공되고, 앱을 닫을 때 cache를 삭제하므로, 사실상 
 이 URL들에 해당하는 resource들은 caching 할 필요가 없는데 처음에 헷갈려서 그냥 다 하게 되었다.
 
-### 선택한 이유
-
 ## Indexed DB
 
 ### 사용 목적
